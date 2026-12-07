@@ -66,6 +66,90 @@
   ],
   "extra": {
     "magento-force": "override",
-    "composer-exit-on-patch-failure": true
+    "composer-exit-on-patch-failure": true,
+    "patches": {
+      "magento/module-async-config": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/module-async-config.patch"
+      },
+      "magento/module-catalog": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/module-catalog.patch",
+        "APSB26-153 249-2026-10-001-CE": "patches/249-2026-10-001-CE/module-catalog.patch"
+      },
+      "magento/module-catalog-inventory": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/module-catalog-inventory.patch"
+      },
+      "magento/module-catalog-url-rewrite-graph-ql": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/module-catalog-url-rewrite-graph-ql.patch"
+      },
+      "magento/module-checkout": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/module-checkout.patch"
+      },
+      "magento/module-gift-message": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/module-gift-message.patch"
+      },
+      "magento/module-quote": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/module-quote.patch"
+      },
+      "magento/module-translation": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/module-translation.patch"
+      },
+      "magento/framework": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/framework.patch",
+        "APSB26-146 VULN-39341_249": "patches/VULN-39341_249/framework.patch",
+        "APSB26-138 249-2026-09-001-CE": "patches/249-2026-09-001-CE/framework.patch",
+        "APSB26-153 249-2026-10-001-CE": "patches/249-2026-10-001-CE/framework.patch"
+      },
+      "magento/module-customer": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/module-customer.patch",
+        "APSB26-92 249-2026-08-001-CE": "patches/249-2026-08-001-CE/module-customer.patch",
+        "APSB26-138 249-2026-09-001-CE": "patches/249-2026-09-001-CE/module-customer.patch",
+        "APSB26-153 249-2026-10-001-CE": "patches/249-2026-10-001-CE/module-customer.patch"
+      },
+      "magento/module-store": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/module-store.patch"
+      },
+      "magento/magento2-base": {
+        "APSB26-73 249-2026-07-001-CE": "patches/249-2026-07-001-CE/magento2-base.patch",
+        "APSB26-92 249-2026-08-001-CE": "patches/249-2026-08-001-CE/magento2-base.patch",
+        "APSB26-146 VULN-39341_249": "patches/VULN-39341_249/magento2-base.patch"
+      },
+      "magento/module-cms": {
+        "APSB26-92 249-2026-08-001-CE": "patches/249-2026-08-001-CE/module-cms.patch"
+      },
+      "magento/module-review": {
+        "APSB26-92 249-2026-08-001-CE": "patches/249-2026-08-001-CE/module-review.patch"
+      },
+      "magento/module-backend": {
+        "APSB26-146 VULN-39341_249": "patches/VULN-39341_249/module-backend.patch"
+      },
+      "magento/module-email": {
+        "APSB26-146 VULN-39341_249": "patches/VULN-39341_249/module-email.patch",
+        "APSB26-153 249-2026-10-001-CE": "patches/249-2026-10-001-CE/module-email.patch"
+      },
+      "magento/module-newsletter": {
+        "APSB26-146 VULN-39341_249": "patches/VULN-39341_249/module-newsletter.patch"
+      },
+      "magento/module-backup": {
+        "APSB26-138 249-2026-09-001-CE": "patches/249-2026-09-001-CE/module-backup.patch"
+      },
+      "magento/module-customer-graph-ql": {
+        "APSB26-138 249-2026-09-001-CE": "patches/249-2026-09-001-CE/module-customer-graph-ql.patch"
+      },
+      "magento/module-import-export": {
+        "APSB26-138 249-2026-09-001-CE": "patches/249-2026-09-001-CE/module-import-export.patch"
+      },
+      "magento/module-instant-purchase": {
+        "APSB26-138 249-2026-09-001-CE": "patches/249-2026-09-001-CE/module-instant-purchase.patch"
+      },
+      "magento/module-paypal": {
+        "APSB26-138 249-2026-09-001-CE": "patches/249-2026-09-001-CE/module-paypal.patch"
+      },
+      "magento/module-sales": {
+        "APSB26-138 249-2026-09-001-CE": "patches/249-2026-09-001-CE/module-sales.patch"
+      },
+      "magento/module-persistent": {
+        "APSB26-153 249-2026-10-001-CE": "patches/249-2026-10-001-CE/module-persistent.patch"
+      }
+    }
   }
 }
